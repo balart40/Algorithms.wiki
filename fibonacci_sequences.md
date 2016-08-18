@@ -25,3 +25,23 @@
 
 # first implementation of fibonacci
 * Generating all the fibonacci sequence up to the n<sup>th</sup> element
+
+```python
+def fib(n):
+    # Initialize array to None
+    array = [None]*(n+1)
+    print array
+    array[0] = 1
+    array[1] = 1
+    # Generate all fibonacci numbers until the nth
+    for i in range(2,n+1):
+        array[i]=array[i-1]+array[i-2]
+    print array
+    # return nth value
+    number = array[n]
+    return number
+    
+n=10
+print "The "+str(n)+"th number of the fibonacci sequence is"
+print fib(n)
+```
