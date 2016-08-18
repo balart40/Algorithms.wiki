@@ -1,2 +1,2 @@
 * Home
-* * First Fibonacci sequence
+ * First Fibonacci sequence
