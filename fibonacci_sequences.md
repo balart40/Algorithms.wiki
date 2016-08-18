@@ -23,7 +23,7 @@
 <br />
 <br />
 
-# first implementation of fibonacci
+## first implementation of fibonacci
 * Generating all the fibonacci sequence up to the n<sup>th</sup> element
 
 ```python
