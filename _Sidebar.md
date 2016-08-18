@@ -1,3 +1,3 @@
 * [Home](https://github.com/balart40/General_Classic_Algorithms/wiki)
- * Languages
-   * Python
+.* Languages
+..* [Python](https://github.com/balart40/General_Classic_Algorithms/wiki/python_algorithms)
