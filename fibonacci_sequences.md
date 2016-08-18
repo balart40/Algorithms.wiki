@@ -2,7 +2,7 @@
 
 * Site Map
     * Definition
-    * [First Implementation](#FirstImplementationoffibonacci)
+    * [First Implementation](#First Implementation of fibonacci)
         * Generating all the fibonacci sequence up to the n<sup>th</sup> element
 
 
@@ -31,5 +31,5 @@
 
 
 
-#FirstImplementationoffibonacci
+# First Implementation of fibonacci
 * Generating all the fibonacci sequence up to the n<sup>th</sup> element
