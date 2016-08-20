@@ -46,9 +46,10 @@ print "The "+str(n)+"th number of the fibonacci sequence is"
 print fib(n)
 ```
 <br />
-You can test the code in the platform provided by the Rice university
-at http://www.codeskulptor.org
-* http://www.codeskulptor.org/#user41_cvEa22xfvoff6It.py
+You can test the code in the platform provided by the Rice university at:
+* http://www.codeskulptor.org
+    * Code
+    * http://www.codeskulptor.org/#user41_cvEa22xfvoff6It.py
 <br />
 <br />
 <br />
