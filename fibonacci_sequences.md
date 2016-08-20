@@ -58,6 +58,7 @@ You can test the code in the platform provided by the Rice university at:
 <br />
 
 ## second implementation recursive fibonacci function
+* Generating all the fibonacci sequence up to the n<sup>th</sup> element
 <br />
 ```python
 # Algorithm that finds the nth number of 
@@ -81,6 +82,12 @@ print fib(n)
 # and n is the n th fibonacci number we seek
 ```
 <br />
+You can test the code in the platform provided by the Rice university at:
+* http://www.codeskulptor.org
+    * Code at CodeSkulptor so you can test it
+    * http://www.codeskulptor.org/#user41_wc2Lh46CpQ91xLI.py
+    * Code at the Github Repo
+    * [Here](https://github.com/balart40/General_Classic_Algorithms/blob/master/python/fibonacci_seq_order_2atn_recursvie_v2.py)
 <br />
 <br />
 <br />
