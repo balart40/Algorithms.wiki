@@ -48,8 +48,10 @@ print fib(n)
 <br />
 You can test the code in the platform provided by the Rice university at:
 * http://www.codeskulptor.org
-    * Code
+    * Code at CodeSkulptor so you can test it
     * http://www.codeskulptor.org/#user41_cvEa22xfvoff6It.py
+    * Code at the Github Repo
+    * [Here](https://github.com/balart40/General_Classic_Algorithms/blob/master/python/fibonacci_seq_order_n_v1.py)
 <br />
 <br />
 <br />
