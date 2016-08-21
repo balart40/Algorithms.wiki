@@ -6,7 +6,7 @@
         * Generating all the fibonacci sequence up to the n<sup>th</sup> element
     * [Second Implementation](#second-implementation-recursive-fibonacci-function)
         * Recursive fibonacci function
-    * [Third Implementation](#third-implementation-recursive-fibonacci-function with cache)
+    * [Third Implementation](#third-implementation-recursive-fibonacci-function-with-cache)
 <br />
 <br />
 <br />
