@@ -1,20 +1,8 @@
-<script type="text/javascript"
-  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
-</script>
-
 # Welcome to the Python Implementation of Fibonacci sequences!
 <br />
 
 ![equation](http://mathurl.com/z4363sd.png)
 <br />
-
-`$ \sum_{i=1}^{10} t_i $`
-
-$$ \sum_{i=1}^{10} t_i $$
-
-`\( \sum_{i=1}^{10} t_i \)`
-
-<div>$$ \sum_{i=1}^{10} t_i $$</div>
 
 * **Site Map**
     * Definition
