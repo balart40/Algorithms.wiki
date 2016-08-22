@@ -32,7 +32,9 @@ MathJax.Hub.Config({
 
 `$ \sum_{i=1}^{10} t_i $`
 
-<div>$$\sum_{i=1}^{10} t_i$$</div>
+`\( \sum_{i=1}^{10} t_i \)`
+
+<div>$$ \sum_{i=1}^{10} t_i $$</div>
 
 * **Site Map**
     * Definition
