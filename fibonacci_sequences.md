@@ -52,7 +52,7 @@ print "The "+str(n)+"th number of the fibonacci sequence is"
 print fib(n)
 ```
 <br />
-So as you can see: $\sum_{i=1}^{10} t_i
+So as you can see: `$\sum_{i=1}^{10} t_i$`
 You can test the code in the platform provided by the Rice university at:
 * http://www.codeskulptor.org
     * Code at CodeSkulptor so you can test it
