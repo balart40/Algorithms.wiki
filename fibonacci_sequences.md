@@ -4,9 +4,8 @@
 
 # Welcome to the Python Implementation of Fibonacci sequences!
 
-http://mathurl.com/z4363sd
-
-http://mathurl.com/z4363sd.png
+![equation](http://mathurl.com/z4363sd)
+![equation](http://mathurl.com/z4363sd.png)
 
 `$ \sum_{i=1}^{10} t_i $`
 
