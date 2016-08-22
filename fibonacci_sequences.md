@@ -28,6 +28,9 @@ MathJax.Hub.Config({
 </script>
 # Welcome to the Python Implementation of Fibonacci sequences!
 
+`$ \sum_{i=1}^{10} t_i $`
+<div>$\sum_{i=1}^{10} t_i$$</div>
+
 * **Site Map**
     * Definition
     * [First Implementation](#first-implementation-of-fibonacci)
@@ -77,7 +80,7 @@ print "The "+str(n)+"th number of the fibonacci sequence is"
 print fib(n)
 ```
 <br />
-So as you can see: `$ \sum_{i=1}^{10} t_i $`
+So as you can see: 
 You can test the code in the platform provided by the Rice university at:
 * http://www.codeskulptor.org
     * Code at CodeSkulptor so you can test it
