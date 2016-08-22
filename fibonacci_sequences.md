@@ -30,7 +30,9 @@ MathJax.Hub.Config({
 # Welcome to the Python Implementation of Fibonacci sequences!
 
 `$ \sum_{i=1}^{10} t_i $`
+
 $$ \sum_{i=1}^{10} t_i $$
+
 `\( \sum_{i=1}^{10} t_i \)`
 
 <div>$$ \sum_{i=1}^{10} t_i $$</div>
