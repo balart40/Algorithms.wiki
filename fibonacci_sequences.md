@@ -3,10 +3,10 @@
 </script>
 
 # Welcome to the Python Implementation of Fibonacci sequences!
+http://mathurl.com/z4363sd
+`$ \sum_{i=1}^{10} t_i $`
 
-`$ sum_{i=1}^{10} t_i $`
-
-$$ sum_{i=1}^{10} t_i $$
+$$ \sum_{i=1}^{10} t_i $$
 
 `\( \sum_{i=1}^{10} t_i \)`
 
