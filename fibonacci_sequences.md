@@ -3,9 +3,13 @@
 </script>
 
 # Welcome to the Python Implementation of Fibonacci sequences!
+<br />
 
 ![equation](http://mathurl.com/z4363sd)
+<br />
+
 ![equation](http://mathurl.com/z4363sd.png)
+<br />
 
 `$ \sum_{i=1}^{10} t_i $`
 
