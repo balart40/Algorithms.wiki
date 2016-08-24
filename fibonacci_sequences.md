@@ -52,20 +52,26 @@ print fib(n)
     * Since we are going to generate all the fibonacci sequence up to the n<sup>th</sup> number we need to create an array of size **n**
     * Then we initialize the first and second array cells to 1 since we know those
     * For the code:
-        * `array[0]=array[1]=1`{.python}
+```python
+array[0]=array[1]=1
+```
     * We will consider the aforementioned an operation and/or iteration therefore we will assign to this the operation constant C<sub>1</sub>
     * Then we have the for array loop which iterate ¡s from i=2 to n-1 with the operation:
-        * ```python 
-array[i]=array[i-1]+array[i-2]```
+```python 
+array[i]=array[i-1]+array[i-2]
+```
     * For which we will add the operation Constant C<sub>2</sub>
     * If you observe the for loop calculate each fibonacci number up to the n-1
     * We assign to the variable number the value of the last calculated fibonacci sequence
-        * ```
-python number=array[n-1]```
+```python 
+number=array[n-1]
+```
     * For which we will assign the operation constant C<sub>3</sub>
     * Finally after all the fibonacci numbers have been calculated we provide the requested one with the line
-        * ```
-python return number```
+        * 
+```python 
+return number
+```
     * For which we will assign the operation constant C<sub>4</sub>
 <br />
     * Therefore to calculate the order or the algorithm we have the following expression
