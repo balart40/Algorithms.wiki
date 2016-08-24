@@ -63,7 +63,7 @@ print fib(n)
     * For which we will add the operation Constant C<sub>2</sub>
     * If you observe the for loop calculate each fibonacci number up to the n-1
     * We assign to the variable number the value of the last calculated fibonacci sequence
-        * ```python number=array[n-1]
+        * ```python number=array[n-1]```
     * For which we will assign the operation constant C<sub>1</sub>
     * Finally after all the fibonacci numbers have been calculated we provide the requested one with the line
         * ````python return number```
