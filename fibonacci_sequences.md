@@ -32,9 +32,8 @@
 
 ## first implementation of fibonacci
 * Generating all the fibonacci sequence up to the n<sup>th</sup> element
-[text](https://github.com/balart40/General_Classic_Algorithms/blob/master/python/fibonacci_seq_order_n_v1.py)
-```python
-def fib(n):
+1```python
+def fib(n):```
     # Initialize array to None
     array = [None]*(n+1)
     print array
