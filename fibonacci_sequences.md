@@ -35,9 +35,13 @@
 <br />
 1```python
 def fib(n):```
+<br />
 2```python
     # Initialize array to None```
-    array = [None]*(n+1)
+<br />
+3```python
+    array = [None]*(n+1)```
+<br />
     print array
     array[0] = 1
     array[1] = 1
