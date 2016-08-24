@@ -62,11 +62,11 @@ print fib(n)
         * ```python number=array[n-1]```
     * For which we will assign the operation constant C<sub>3</sub>
     * Finally after all the fibonacci numbers have been calculated we provide the requested one with the line
-        * ````python return number```
+        * ```python return number```
     * For which we will assign the operation constant C<sub>4</sub>
 <br />
     * Therefore to calculate the order or the algorithm we have the following expression
-        * http://mathurl.com/jb2w4ep.png
+        * ![](http://mathurl.com/jb2w4ep.png)
 
 <br />
 You can test the code in the platform provided by the Rice university at:
