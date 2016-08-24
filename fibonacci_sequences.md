@@ -52,8 +52,8 @@ n=10
 print "The "+str(n)+"th number of the fibonacci sequence is"
 print fib(n)
 ```
+* If you follow the 
 <br />
-So as you can see: 
 You can test the code in the platform provided by the Rice university at:
 * http://www.codeskulptor.org
     * Code at CodeSkulptor so you can test it
