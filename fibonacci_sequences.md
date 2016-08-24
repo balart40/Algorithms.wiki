@@ -1,9 +1,5 @@
 # Welcome to the Python Implementation of Fibonacci sequences!
 <br />
-
-![equation](http://mathurl.com/z4363sd.png)
-<br />
-
 * **Site Map**
     * Definition
     * [First Implementation](#first-implementation-of-fibonacci)
@@ -57,17 +53,21 @@ print fib(n)
     * Then we initialize the first and second array cells to 1 since we know those
     * For the code:
         * ```python array[0]=array[1]=1```
-    * We will consider this an operation (iteration) therefore we will assign to this the constant C<sub>1</sub>
+    * We will consider this an operation/iteration therefore we will assign to this the constant C<sub>1</sub>
     * Then we have the for array loop which iterate ¡s from i=2 to n-1 with the operation:
         * ````python array[i]=array[i-1]+array[i-2]```
     * For which we will add the operation Constant C<sub>2</sub>
     * If you observe the for loop calculate each fibonacci number up to the n-1
     * We assign to the variable number the value of the last calculated fibonacci sequence
         * ```python number=array[n-1]```
-    * For which we will assign the operation constant C<sub>1</sub>
+    * For which we will assign the operation constant C<sub>3</sub>
     * Finally after all the fibonacci numbers have been calculated we provide the requested one with the line
         * ````python return number```
-    * For which we will assign the operation constant C<sub>1</sub>
+    * For which we will assign the operation constant C<sub>4</sub>
+<br />
+    * Therefore to calculate the order or the algorithm we have the following expression
+        * ![equation](http://mathurl.com/jb2w4ep)
+
 <br />
 You can test the code in the platform provided by the Rice university at:
 * http://www.codeskulptor.org
