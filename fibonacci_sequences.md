@@ -33,15 +33,10 @@
 ## first implementation of fibonacci
 * Generating all the fibonacci sequence up to the n<sup>th</sup> element
 <br />
-1```python
-def fib(n):```
-<br />
-2```python
-    # Initialize array to None```
-<br />
-3```python
-    array = [None]*(n+1)```
-<br />
+```python
+def fib(n):
+    # Initialize array to None
+    array = [None]*(n+1)
     print array
     array[0] = 1
     array[1] = 1
