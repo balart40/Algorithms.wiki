@@ -66,15 +66,29 @@ array[i]=array[i-1]+array[i-2]
 ```python 
 number=array[n-1]
 ```
-    * For which we will assign the operation constant C<sub>3</sub>
+* For which we will assign the operation constant C<sub>3</sub>
     * Finally after all the fibonacci numbers have been calculated we provide the requested one with the line
-        * 
 ```python 
 return number
 ```
 * For which we will assign the operation constant C<sub>4</sub>
     * Therefore to calculate the order or the algorithm we have the following expression
-        * ![](http://mathurl.com/jb2w4ep.png)
+        * ![](http://mathurl.com/zck9hzd.png)
+    * Then making a variable change 
+    * k=n-1, n=2, then k=1, and we use another iterator (in this case j)
+    * Also We group the Constants C<sub>1</sub>,C<sub>3</sub> and C<sub>4</sub> into C<sub>134</sub>
+    * Leading in to the following expression
+        * ![](http://mathurl.com/huugmm2.png)
+    * The C<sub>5</sub> denotes the n=1 and n=2 constants
+    * We rename the C<sub>134</sub> to C<sub>6</sub>
+    * And since we know that the summation of a constant from j=1 to k is K then
+        * ![](http://mathurl.com/j8ldo2k.png)
+    * Developing the expression, re-substituting k=n-1, and grouping constant we obtain 
+        * ![](http://mathurl.com/zrceq64.png)
+    * We observe therefore that the order is lineal
+    * Therefore
+        * ![](http://mathurl.com/zgoadj7.png)
+    * The order of this algorithm is linear
 
 <br />
 You can test the code in the platform provided by the Rice university at:
