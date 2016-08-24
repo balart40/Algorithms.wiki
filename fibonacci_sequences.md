@@ -61,6 +61,7 @@ array[0]=array[1]=1
 ```python 
 array[i]=array[i-1]+array[i-2]
 ```
+<br />
     * For which we will add the operation Constant C<sub>2</sub>
     * If you observe the for loop calculate each fibonacci number up to the n-1
     * We assign to the variable number the value of the last calculated fibonacci sequence
