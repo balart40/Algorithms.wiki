@@ -52,7 +52,7 @@ print fib(n)
     * Since we are going to generate all the fibonacci sequence up to the n<sup>th</sup> number we need to create an array of size **n**
     * Then we initialize the first and second array cells to 1 since we know those
     * For the code:
-        *`python array[0]=array[1]=1`
+        * `python array[0]=array[1]=1`
     * We will consider the aforementioned an operation and/or iteration therefore we will assign to this the operation constant C<sub>1</sub>
     * Then we have the for array loop which iterate ¡s from i=2 to n-1 with the operation:
         * ```python 
