@@ -66,7 +66,7 @@ print fib(n)
     * For which we will assign the operation constant C<sub>4</sub>
 <br />
     * Therefore to calculate the order or the algorithm we have the following expression
-        * ![equation](http://mathurl.com/jb2w4ep)
+        * http://mathurl.com/jb2w4ep.png
 
 <br />
 You can test the code in the platform provided by the Rice university at:
