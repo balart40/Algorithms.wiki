@@ -7,6 +7,8 @@
     * [Second Implementation](#second-implementation-recursive-fibonacci-function)
         * Recursive fibonacci function
     * [Third Implementation](#third-implementation-recursive-fibonacci-function-with-cache)
+    * [Fourth Implementation](#fourth-implementation-generating-all-fib-sequence-numbers-without-saving-each-one-in-array-memory-efficient)
+        * Generates all fibonacci sequence nnumbers up to the n<sup>th</sup> element but does not saves them on array, memory efficient
 <br />
 <br />
 <br />
@@ -176,3 +178,42 @@ You can test the code in the platform provided by the Rice university at:
     * Code at the Github Repo
     * [Here]
 (https://github.com/balart40/General_Classic_Algorithms/blob/master/python/fibonacci_seq_order_n_recursvie_w_cache_v3.py)
+
+<br />
+
+## fourth implementation generating all fib sequence numbers without saving each one in array memory efficient
+
+```python
+# Algorithm that finds the nth number of 
+# the fibonacci sequence
+def fib(n):
+    # Jut define the first fibonacci numbers
+    a=1
+    b=1
+    # Generate all fibonacci numbers until the nth
+    for i in range(2,n+1):
+        c=a+b
+        b=a
+        a=c
+    # return nth value
+    number = c
+    return number
+    
+n=8
+print "The "+str(n)+"th number of the fibonacci sequence is"
+print fib(n)
+
+# The order of this algorithm is:
+# E O (n )
+# is N (linear)
+# Since the for loop goes through all the values
+# of the array of length n
+```
+<br />
+You can test the code in the platform provided by the Rice university at:
+* http://www.codeskulptor.org
+    * Code at CodeSkulptor so you can test it
+    * http://www.codeskulptor.org/#user41_cZq3ktnE0Y6i5nW.py
+    * Code at the Github Repo
+    * [Here]
+(https://github.com/balart40/General_Classic_Algorithms/blob/master/python/fibonacci_seq_order_n_noArray_v4.py)
