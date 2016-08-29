@@ -2,7 +2,7 @@
 
 * Site Map
     * [First implementation: Print two arrays content: Linear Order](#first-implementation-linear-order)
-    * [Second implementation: Print sum of two arrays: Non Linear Order](#algorithm-to-print-sum-of-two-to arrays)
+    * [Second implementation: Print sum of two arrays: Non Linear Order](#second-implementation-print-sum-of-two arrays)
 
 <br \>
 <br \>
