@@ -1,7 +1,7 @@
 # Welcome to the Printer of two arrays wiki
 
 * Site Map
-    * First implementation: Linear Order
+    * [First implementation: Linear Order](#first-implementation-linear-order)
 
 <br \>
 <br \>
@@ -44,5 +44,4 @@ You can test the code in the platform provided by the Rice university at:
     * Code at the Github Repo
     * [Here]
 (https://github.com/balart40/General_Classic_Algorithms/blob/master/python/printer_two_arrays_v1.py)
-
 
