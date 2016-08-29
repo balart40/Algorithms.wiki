@@ -45,11 +45,11 @@ You can test the code in the platform provided by the Rice university at:
     * Code at the Github Repo
     * [Here]
 (https://github.com/balart40/General_Classic_Algorithms/blob/master/python/printer_two_arrays_v1.py)
+<br \>
 
 ## second implementation print sum of two arrays
 
 ```python
-
 # algorithm to print sum of two to arrays
 
 def printer(arrayA, arrayB):
