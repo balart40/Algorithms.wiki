@@ -3,5 +3,5 @@
 * You will fin the code of the Python Algorithms implementations [here](https://github.com/balart40/General_Classic_Algorithms/tree/master/python)
 
 * [Fibonacci Sequence](https://github.com/balart40/General_Classic_Algorithms/wiki/fibonacci_sequences)
-* [Finding minimum value of array]()
+* [Finding minimum value of array](https://github.com/balart40/General_Classic_Algorithms/wiki/minimum_value_of_array)
 * [Printer of two arrays]()
