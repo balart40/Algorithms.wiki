@@ -1,5 +1,7 @@
 # Welcome to the Python Implementation of Fibonacci sequences!
+
 <br />
+
 * **Site Map**
     * Definition
     * [First Implementation](#first-implementation-of-fibonacci)
