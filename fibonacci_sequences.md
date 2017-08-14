@@ -11,6 +11,7 @@
     * [Third Implementation](#third-implementation-recursive-fibonacci-function-with-cache)
     * [Fourth Implementation](#fourth-implementation-generating-all-fib-sequence-numbers-without-saving-each-one-in-array-memory-efficient)
         * Generates all fibonacci sequence nnumbers up to the n<sup>th</sup> element but does not saves them on array, memory efficient
+
 <br />
 <br />
 <br />
@@ -32,7 +33,9 @@
 
 ## first implementation of fibonacci
 * Generating all the fibonacci sequence up to the n<sup>th</sup> element
+
 <br />
+
 ```python
 def fib(n):
     # Initialize array to None
