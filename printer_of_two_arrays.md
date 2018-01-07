@@ -70,5 +70,4 @@ You can test the code in the platform provided by the Rice university at:
     * Code at CodeSkulptor so you can test it
     * http://www.codeskulptor.org/#user41_xp2dEootJiAD6Om.py
     * Code at the Github Repo
-    * [Here]
-(https://github.com/balart40/General_Classic_Algorithms/blob/master/python/printer_sum_two_arrays.py)
+    * [Here](https://github.com/balart40/General_Classic_Algorithms/blob/master/python/printer_sum_two_arrays.py)
