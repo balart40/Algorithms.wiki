@@ -96,8 +96,11 @@ return number
     * Therefore
         * ![](http://mathurl.com/zgoadj7.png)
     * The order of this algorithm is linear
+
 <br />
+
 You can test the code in the platform provided by the Rice university at:
+
 * http://www.codeskulptor.org
     * Code at CodeSkulptor so you can test it
     * http://www.codeskulptor.org/#user41_cvEa22xfvoff6It.py
