@@ -26,5 +26,4 @@ You can test the code in the platform provided by the Rice university at:
     * Code at CodeSkulptor so you can test it
     * http://www.codeskulptor.org/#user41_13W8M1B4omSPwnk.py
     * Code at the Github Repo
-    * [Here]
-(https://github.com/balart40/General_Classic_Algorithms/blob/master/python/minimum_value_of_array.py)
+    * [Here](https://github.com/balart40/General_Classic_Algorithms/blob/master/python/minimum_value_of_array.py)
