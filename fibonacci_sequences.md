@@ -112,6 +112,7 @@ You can test the code in the platform provided by the Rice university at:
 ## second implementation recursive fibonacci function
 * Generating all the fibonacci sequence up to the n<sup>th</sup> element
 <br />
+
 ```python
 # Algorithm that finds the nth number of 
 # the fibonacci sequence, recursive implementation
