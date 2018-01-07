@@ -44,8 +44,7 @@ You can test the code in the platform provided by the Rice university at:
     * Code at CodeSkulptor so you can test it
     * http://www.codeskulptor.org/#user41_NGER4gVM5woK0IS.py
     * Code at the Github Repo
-    * [Here]
-(https://github.com/balart40/General_Classic_Algorithms/blob/master/python/printer_two_arrays_v1.py)
+    * [Here](https://github.com/balart40/General_Classic_Algorithms/blob/master/python/printer_two_arrays_v1.py)
 <br \>
 
 ## second implementation print sum of two arrays
