@@ -65,6 +65,7 @@ arrayB = [1,1,2,3,5,8,12,20,32,52,84]
 printer(arrayA, arrayB)
 ```
 <br />
+
 You can test the code in the platform provided by the Rice university at:
 * http://www.codeskulptor.org
     * Code at CodeSkulptor so you can test it
