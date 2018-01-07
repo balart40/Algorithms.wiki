@@ -219,5 +219,4 @@ You can test the code in the platform provided by the Rice university at:
     * Code at CodeSkulptor so you can test it
     * http://www.codeskulptor.org/#user41_cZq3ktnE0Y6i5nW.py
     * Code at the Github Repo
-    * [Here]
-(https://github.com/balart40/General_Classic_Algorithms/blob/master/python/fibonacci_seq_order_n_noArray_v4.py)
+    * [Here](https://github.com/balart40/General_Classic_Algorithms/blob/master/python/fibonacci_seq_order_n_noArray_v4.py)
