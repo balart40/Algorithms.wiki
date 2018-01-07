@@ -96,7 +96,6 @@ return number
     * Therefore
         * ![](http://mathurl.com/zgoadj7.png)
     * The order of this algorithm is linear
-
 <br />
 You can test the code in the platform provided by the Rice university at:
 * http://www.codeskulptor.org
@@ -176,6 +175,7 @@ print fib(n, cache)
 # Due to the cache we no longer repeat existing operations
 ```
 <br />
+
 You can test the code in the platform provided by the Rice university at:
 * http://www.codeskulptor.org
     * Code at CodeSkulptor so you can test it
