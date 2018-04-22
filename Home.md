@@ -2,7 +2,7 @@
 
 Table of Contents Of Algorithms about:
 * [Sequences](https://github.com/balart40/Algorithms/wiki/Sequences)
-* Arrays
+* [Arrays](https://github.com/balart40/Algorithms/wiki/Arrays)
 * Sorting
 
 Enjoy!
