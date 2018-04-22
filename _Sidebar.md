@@ -4,5 +4,5 @@
     * [Arrays](https://github.com/balart40/Algorithms/wiki/Arrays)
         * [Minimum Value of array](https://github.com/balart40/Algorithms/wiki/minimum_value_of_array)
         * [Printer of two arrays](https://github.com/balart40/Algorithms/wiki/printer_of_two_arrays)
-    * Sorting
+    * [Sorting](https://github.com/balart40/Algorithms/wiki/Sorting)
             
