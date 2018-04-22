@@ -4,3 +4,4 @@ In here we will address several algorithms which involve the generation of mathe
 
 ## Table Of Contents Of Algorithms about Sequences
 * [Fibonacci](https://github.com/balart40/Algorithms/wiki/fibonacci_sequences)
+* Count And Say
